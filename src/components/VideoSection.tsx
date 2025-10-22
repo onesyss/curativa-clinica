@@ -98,24 +98,18 @@ export default function VideoSection() {
                 <h3 className="font-bold text-gray-900 mb-2 line-clamp-2">{video.title}</h3>
                 <p className="text-gray-600 text-sm mb-4 line-clamp-2">{video.description}</p>
                 
-                {activeTab === 0 ? (
-                  <div className="flex items-center justify-between text-sm text-gray-500 mb-4">
-                    <div className="flex items-center space-x-4">
-                      <div className="flex items-center space-x-1">
-                        <Heart size={16} />
-                        <span>{video.likes}</span>
-                      </div>
-                      <div className="flex items-center space-x-1">
-                        <MessageCircle size={16} />
-                        <span>{video.comments}</span>
-                      </div>
+                <div className="flex items-center justify-between text-sm text-gray-500 mb-4">
+                  <div className="flex items-center space-x-4">
+                    <div className="flex items-center space-x-1">
+                      <Heart size={16} />
+                      <span>{video.likes}</span>
+                    </div>
+                    <div className="flex items-center space-x-1">
+                      <MessageCircle size={16} />
+                      <span>{video.comments}</span>
                     </div>
                   </div>
-                ) : (
-                  <div className="text-sm text-gray-500 mb-4">
-                    {video.views} visualizações
-                  </div>
-                )}
+                </div>
 
                 <a
                   href={video.url}
